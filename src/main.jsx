@@ -1,9 +1,13 @@
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
 import "./index.css";
-import HomePage from "./homepage";
-import Navbar from "./navbar";
-import Menu from "./menu";
+
+// Page Imports
+import HomePage from "./pages/HomePage";
+import Menu from "./pages/Menu";
+
+// Component Imports
+import Navbar from "./components/Navbar";
 
 createRoot(document.getElementById("root")).render(
   <StrictMode>

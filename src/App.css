@@ -4,19 +4,14 @@
   background-color: #CEAF93;
 } */
 
-#menu{
-  background-color: #4E3B2D;
-}
-
 /* Hide scrollbar but keep scroll */
-.no-scrollbar::-webkit-scrollbar {
+/* .no-scrollbar::-webkit-scrollbar {
   display: none;
 }
 
 .no-scrollbar {
-  -ms-overflow-style: none;  /* IE & Edge */
-  scrollbar-width: none;     /* Firefox */
-}
+  -ms-overflow-style: none;  
+} */
 
 /* #root {
   max-width: 1280px;
